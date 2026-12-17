@@ -35,6 +35,14 @@ streamlit run streamlit_app.py
 
 The app opens at `http://localhost:8501`.
 
+## Deploy to Render
+
+The repository includes a `render.yaml` Blueprint for a free Render web service. In Render, create a new Blueprint and connect `intekhabstatic/YouTube_Chatbot` on the `main` branch. Render will install `requirements.txt` and launch the Streamlit app using its assigned port.
+
+The app needs an OpenRouter API key to index transcripts and answer questions. Visitors can enter their own key in the sidebar. To provide a shared key for all visitors, add `OPENROUTER_API_KEY` under the service's **Environment** settings in Render; keep it there as a secret and never commit it to GitHub. Requests using a shared key are billed to that OpenRouter account.
+
+The free service may spin down when idle, so its first request after inactivity can take longer to load.
+
 ## Notes
 
 - Transcript indexing uses OpenRouter's embedding endpoint; chat answers use the selected OpenRouter model. Those API calls may incur charges under your OpenRouter account.
