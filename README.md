@@ -1,5 +1,7 @@
 # YouTube Chat Studio
 
+**Live app:** [Open YouTube Chat Studio](https://youtube-chatbot-qlq8.onrender.com)
+
 An interactive frontend for the RAG workflow in `YouTube_Chatbot.ipynb`. Paste a YouTube link, ingest its captions, and chat with answers grounded in retrieved transcript passages.
 
 The original notebook is included unchanged. The app keeps the same core pipeline: `youtube-transcript-api` for captions, LangChain text splitting, OpenRouter embeddings, FAISS similarity search, and an OpenRouter chat model.
