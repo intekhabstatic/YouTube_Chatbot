@@ -1,0 +1,11 @@
+streamlit>=1.61.1
+youtube-transcript-api>=1.2.6
+langchain-community
+langchain-core
+langchain-openai
+langchain-openrouter>=0.3.0
+langchain-text-splitters
+faiss-cpu
+tiktoken
+python-dotenv
+
